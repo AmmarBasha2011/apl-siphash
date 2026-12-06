@@ -1,0 +1,20 @@
+{
+  "name": "siphash",
+  "package": "siphash",
+  "version": "1.0.0",
+  "title": "مكتبة siphash — مكتبة siphash للغة APL للغة APL",
+  "description": "مكتبة siphash للغة APL. كلمات عربية للغة APL تلف حزمة siphash.",
+  "entry": "siphash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "siphash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "siphash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-siphash"
+}
